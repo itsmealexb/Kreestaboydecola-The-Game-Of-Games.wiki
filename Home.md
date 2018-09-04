@@ -1,4 +1,4 @@
-# 🐉 Welcome to the DeColas & Dragons wiki!
+# 🐉 Welcome to the Kreestaboydecola wiki!
 
 * Current Party: 
     * 🎸 Panros the Scribe, Half-Elf Bard
