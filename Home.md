@@ -1,6 +1,11 @@
 # 🐉 Welcome to the DeColas & Dragons wiki!
 
-* Current Team: 
+* Current Party: 
+    * 🎸 Panros the Scribe, Half-Elf Bard
+    * 🔪 Dresmorda Viclolth, Half Drow Rogue
+    * ✨ Meatloafsal's Character, Changeling Sorcerer
+    * 🛡 Orryn Thrice-Burned, Dwarf Fighter
+
 * Current campaign: [Princes of the Apocolypse][campaign]
 
 [campaign]: URL GOES HERE
@@ -9,7 +14,8 @@
 
 The story so far: [[a brief summary|summary]] of the entire adventure.
 
-* [[Episode 1 - Beginnings|01-beginnings]]
+* [[Episode 1 - Antiheroes To The Rescue|01-beginnings]]
+* [[Episode 2 - Fighting Blind|01-beginnings]]
 
 ## Cliches
 
