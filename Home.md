@@ -1,4 +1,4 @@
-# 🐉 Welcome to the Dungeons-and-Dragons-and-DeColas wiki!
+# 🐉 Welcome to the DeColas & Dragons wiki!
 
 * Current Team: 
 * Current campaign: [Princes of the Apocolypse][campaign]
