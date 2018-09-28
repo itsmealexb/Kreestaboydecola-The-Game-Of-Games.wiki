@@ -15,9 +15,9 @@
 The story so far: [[a brief summary|summary]] of the entire adventure.
 
 * [[Episode 1 - Antiheroes To The Rescue|01-beginnings]]
-* [[Episode 2 - Fighting Blind|01-beginnings]]
-* [[Episode 3 - R.O.U.S. (Rodents Of Unusual Size)|01-beginnings]]
-* [[Episode 4 - Bear Negotiation Tactics|01-beginnings]]
+* [[Episode 2 - Fighting Blind|02-fighting-blind]]
+* [[Episode 3 - R.O.U.S. (Rodents Of Unusual Size)|03-ROUS]]
+* [[Episode 4 - Bear Negotiation Tactics|04-bear-negotiation-tactics]]
 
 ## Cliches
 
