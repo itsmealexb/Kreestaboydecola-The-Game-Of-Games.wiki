@@ -12,8 +12,6 @@
 
 ## Episode Recaps
 
-The story so far: [[a brief summary|summary]] of the entire adventure.
-
 * [[Episode 1 - Antiheroes To The Rescue|01-beginnings]]
 * [[Episode 2 - Fighting Blind|02-fighting-blind]]
 * [[Episode 3 - Neghostiations|03-Neghostiations]]
