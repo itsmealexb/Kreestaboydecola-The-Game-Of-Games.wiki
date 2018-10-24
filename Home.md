@@ -17,6 +17,7 @@
 * [[Episode 3 - Neghostiations|03-Neghostiations]]
 * [[Episode 4 - R.O.U.S. (Rodents Of Unusual Size)|03-ROUS]]
 * [[Episode 5 - Bear Face Negotiation Tactics|04-bear-negotiation-tactics]]
+* [[Episode 6 - How to Make Friends and Raid Boarding Houses|06-how-to-make-friends-and-raid-boarding-houses]]
 * [[Episode 7 - Weaponized Cats|07-weaponized-cats]]
 * [[Episode 8 - Quoth The Raven, S His D|08-quoth-the-raven-s-his-d]]
 
